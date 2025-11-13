@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+<style>
+body {
+  background-image: url("greenbg.jpg"); 
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  position: relative; 
+}
+
+#school-logo-right {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 100px;
+}
+
+#school-logo-left {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 100px;
+}
+
+.container {
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 20px;
+  margin: auto;
+  max-width: 600px;
+}
+
+.title {
+  background-image: url("bg558.jfif");
+  background-size: cover;
+  background-position: center;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  text-align: center; /* Center align the text */
+  color: white; /* Set text color to white */
+}
+
+/* Center align the dropdown words */
+.form-group select {
+  text-align-last: center;
+}
+</style>
+</head>
+<body>
+<img id="school-logo-right" src="ok.png" alt="School Logo">
+<img id="school-logo-left" src="ok.png" alt="School Logo">
+
+<div class="container">
+  <div class="title">
+    <h2>STUDENT EVALUATION FORM</h2>
+  </div>
+  <div class="form-group">
+    <form name="myForm" class="form-horizontal" onsubmit="return validateForm()" method="post">
+        <b>STUDENT'S NAME: </b>
+      <select name="fname" class="form-control" required>
+        <option value="">Select</option>
+        <option value="Student1">Student1</option>
+        <option value="Student2">Student2</option>
+        <option value="Student3">Student3</option>
+        <option value="Student4">Student5</option>
+        <option value="Student5">Student5</option>
+      </select>
+  </div>
+
+  <!-- Dropdowns for scores -->
+  <div class="form-group">
+    <b>GROUP ACTIVITIES (GA): </b>
+    <select name="ga" class="form-control" required>
+      <option value="">Select</option>
+      <option value="0">0</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+      <option value="7">7</option>
+      <option value="8">8</option>
+      <option value="9">9</option>
+      <option value="10">10</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <b>INDIVIDUAL ACTIVITY (IA): </b>
+    <select name="ia" class="form-control" required>
+      <option value="">Select</option>
+      <option value="0">0</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+      <option value="7">7</option>
+      <option value="8">8</option>
+      <option value="9">9</option>
+      <option value="10">10</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <b>ANSWERED QUESTIONS (AQ): </b>
+    <select name="aq" class="form-control" required>
+      <option value="">Select</option>
+      <option value="0">0</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+      <option value="7">7</option>
+      <option value="8">8</option>
+      <option value="9">9</option>
+      <option value="10">10</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <b>PROJECT SUBMISSION (PS): </b>
+    <select name="ps" class="form-control" required>
+      <option value="">Select</option>
+      <option value="0">0</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+      <option value="7">7</option>
+      <option value="8">8</option>
+      <option value="9">9</option>
+      <option value="10">10</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <b>LISTENING(L): </b>
+    <select name="l" class="form-control" required>
+      <option value="">Select</option>
+      <option value="0">0</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+      <option value="7">7</option>
+      <option value="8">8</option>
+      <option value="9">9</option>
+      <option value="10">10</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <b>MEDIA APPLICATION (MA): </b> 
+    <select name="ma" class="form-control" required>
+      <option value="">Select</option>
+      <option value="0">0</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+      <option value="7">7</option>
+      <option value="8">8</option>
+      <option value="9">9</option>
+      <option value="10">10</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <b>ROLE PLAYING (RP): </b>
+    <select name="rp" class="form-control" required>
+      <option value="">Select</option>
+      <option value="0">0</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+      <option value="7">7</option>
+      <option value="8">8</option>
+      <option value="9">9</option>
+      <option value="10">10</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <b>DISCUSSION (D):</b>
+    <select name="d" class="form-control" required>
+      <option value="">Select</option>
+      <option value="0">0</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+      <option value="7">7</option>
+      <option value="8">8</option>
+      <option value="9">9</option>
+      <option value="10">10</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <b>PAPER AND PENCIL TEST (PPT):</b> 
+    <select name="ppt" class="form-control" required>
+      <option value="">Select</option>
+      <option value="0">0</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+      <option value="7">7</option>
+      <option value="8">8</option>
+      <option value="9">9</option>
+      <option value="10">10</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <b>MICRO PROJECT (MP):</b> 
+    <select name="mp" class="form-control" required>
+      <option value="">Select</option>
+      <option value="0">0</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+      <option value="7">7</option>
+      <option value="8">8</option>
+      <option value="9">9</option>
+      <option value="10">10</option>
+    </select>
+  </div>
+
+  <input class="btn btn-primary" type="submit" value="Submit">
+  </form>
+  <p id="root">..</p>
+</div>
+
+<script>
+
+function validateForm() {
+    let x = document.forms["myForm"]["fname"].value;
+    if (x == "") {
+        alert("Name must be selected");
+        return false;
+    } else {
+        // JavaScript code to compute total score and perform validation
+        let scores = {
+            "GA": parseInt(document.forms["myForm"]["ga"].value),
+            "IA": parseInt(document.forms["myForm"]["ia"].value),
+            "AQ": parseInt(document.forms["myForm"]["aq"].value),
+            "PS": parseInt(document.forms["myForm"]["ps"].value),
+            "L": parseInt(document.forms["myForm"]["l"].value),
+            "MA": parseInt(document.forms["myForm"]["ma"].value),
+            "RP": parseInt(document.forms["myForm"]["rp"].value),
+            "D": parseInt(document.forms["myForm"]["d"].value),
+            "PPT": parseInt(document.forms["myForm"]["ppt"].value),
+            "MP": parseInt(document.forms["myForm"]["mp"].value)
+        };
+
+        let totalScore = Object.values(scores).reduce((a, b) => a + b, 0);
+        document.getElementById("root").innerHTML = "Total Score: " + totalScore;
+
+        if (totalScore < 50) {
+            alert("Failed");
+        } else {
+            alert("Passed");
+        }
+    }
+    return false; 
+}
+</script>
+</body>
+</html>
